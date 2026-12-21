@@ -9,7 +9,6 @@
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Neo4j](https://img.shields.io/badge/graph-Neo4j-008CC1)
-![License](https://img.shields.io/badge/license-MIT-green)
 
 </div>
 
@@ -159,8 +158,9 @@ AyurGraph is a **research and educational project**. It is not a medical device 
 ## Author
 
 **Gairik Chakraborty**, B.Tech CSBS, Meghnad Saha Institute of Technology
-Final year project · Guide: *add name here*
-
-## License
-
-MIT, see [LICENSE](LICENSE). Check the licenses of any datasets you reuse (for example, some are restricted to non-commercial research use).
+**Aniket Biswas**, B.Tech CSBS, Meghnad Saha Institute of Technology
+**Akash Sardar**, B.Tech CSBS, Meghnad Saha Institute of Technology
+**Rishab Bir**, B.Tech CSBS, Meghnad Saha Institute of Technology
+**Ashmita Patra**, B.Tech CSBS, Meghnad Saha Institute of Technology
+**Debanjana Roy Chowdhury**, B.Tech CSBS, Meghnad Saha Institute of Technology
+Final year project · Guide: *Mr. Biplab Mandal*
