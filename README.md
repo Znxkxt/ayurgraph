@@ -155,12 +155,13 @@ Students, researchers and developers working with Ayurvedic knowledge, and anyon
 
 AyurGraph is a **research and educational project**. It is not a medical device and does not provide medical advice, diagnosis or treatment. Annotations are drawn from classical texts and have not been clinically validated. Always consult a qualified practitioner.
 
-## Author
+## Authors
 
-**Gairik Chakraborty**, B.Tech CSBS, Meghnad Saha Institute of Technology
-**Aniket Biswas**, B.Tech CSBS, Meghnad Saha Institute of Technology
-**Akash Sardar**, B.Tech CSBS, Meghnad Saha Institute of Technology
-**Rishab Bir**, B.Tech CSBS, Meghnad Saha Institute of Technology
-**Ashmita Patra**, B.Tech CSBS, Meghnad Saha Institute of Technology
-**Debanjana Roy Chowdhury**, B.Tech CSBS, Meghnad Saha Institute of Technology
-Final year project · Guide: *Mr. Biplab Mandal*
+1. **Gairik Chakraborty**, B.Tech CSBS, Meghnad Saha Institute of Technology
+2. **Aniket Biswas**, B.Tech CSBS, Meghnad Saha Institute of Technology
+3. **Akash Sardar**, B.Tech CSBS, Meghnad Saha Institute of Technology
+4. **Rishab Bir**, B.Tech CSBS, Meghnad Saha Institute of Technology
+5. **Ashmita Patra**, B.Tech CSBS, Meghnad Saha Institute of Technology
+6. **Debanjana Roy Chowdhury**, B.Tech CSBS, Meghnad Saha Institute of Technology
+
+Guide: **Mr. Biplab Mandal**
